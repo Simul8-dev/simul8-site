@@ -1,0 +1,71 @@
+---
+id: reading
+title: "`POST /v1/collateral/reading`"
+description: "# Errors"
+sidebar_label: "`POST /v1/collateral/reading`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVU0tv2zAM/isEd9kA5dGgh8G3bt2hh6JDm52SAGUsOtYmS6okJwsM//eBdtdkbf/AfLFB8/E9yA4z7RIWKyy9tZQ5ksWNQs2pjCZk4x0W+AG+xehjWrt7zm10CS4XCzjU7IBgT7ZlMAmcz0CguTQNWXBts+UIPkKuGdKx2XqbQJuq4jhdu7UrfRPazOAdw2k4RCZt3A6q6BugtQs+GYEB5DQQhGhKhuQopNpn+Hh9tbyaXH6aokIfOJKk3mgs8LkPKoz81HLKX7w+YtFh6V1ml+WTQrCmHGpmP5NQ7TCVNTeERdf3/VhrImsscmx5CKTgXeIkuYv5XF7/irWshc/ATf9lg73Cy8XibfIt2crHhjW88PRxJIkyv+Fce6ETfMqoMFCuscDZ/mJ20mx24mpc5WVKNtkyFvhgmtZ+Lq4pE7529ewfTAaXjGaXTT7CnqOpnpVRcKBc1takPHhw5lXFrCFJG8o+okJrSnaJBYGjRgDc3izh7h6uApU1TxbTuYAcxlSG47sJvcI9xzSCvJjOx5AI0JA7a/34/e5hCe9L8fia7Znv/8k652MQlpl/51mwZJyo0EYrXMY1WOH+AtX55aqXtd8orGVlihV23ZYS/4i27yX81HI8YrHaKNxTNLSVRVlteoU1kxZPVh3+4iMW+HWUbLIUKJJuW4H05mz6zdmmiiuocPt8bo3XUhPpIOjogAUOtyrVwxENsQ4tuV1LO8kde8rzB3pyljU=
+sidebar_class_name: "post api-method"
+info_path: docs/api/data/simul-8-data
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/collateral/reading`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/collateral/reading"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+# Errors
+Returns 422 when a value is not a decimal number or the symbols differ.
+
+compute one collateral reading from a
+position and a price snapshot (DATA-4).
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./reading.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./reading.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

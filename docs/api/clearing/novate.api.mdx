@@ -1,0 +1,75 @@
+---
+id: novate
+title: "`POST /v1/ccp/novate`"
+description: "The CCP substitutes itself for the counterparty: the answer carries the"
+sidebar_label: "`POST /v1/ccp/novate`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVNtO20AQ/ZXV9KGt5FyIUFX5jUZ9QBUCQfqURGKynsQLzq6ZnY0bWf73amxANPAJ9Yvt8ZyzZy7HLQjuIuRLsLaGdQYFRcuuFhc85LAoycznNyamTRQnSSgaJ5GqrdkGNlKSsSF5Ia6R5Zj3EfSxITYWmR1FDa38fH7zOZrQeCOMBRmmLTF5q9lFj/LhgHqqiYKS4thcmGjJk7HoDdMDWRmoXhLHK7/yn8xP5sBx5W9JEvtozmcz05Tke9KBwUWT/KMPzYB51ofPUl4PbpyUBvt6T0Su/JerX4vRt69jyCDUxD3gsoAcejRBBkxPiaL8CMUR8hZs8EJe9BHrunK2h0weova1hWhL2iPkbdd1A9YxFZALJ+oDsQ4+UtTc2XSqt/eTeVU+VARdBuez2fvc30PxQzdAD9yTlEHl1yEKZFCjlJDD5HA2sbaevBbl/DYonzipCHK4c/tUfc/nFSE7v4PTfTn5bkbDiry8liFFyoxNUULh0PfDZ9qlCiXw0dSBBSsTlUUjkEHlLPlIKsLjXjVcXS7M9a25qNGWNJqNp6qzIC9u64g/TOgyOBDHQePZeDqEtPY9+jfU9zfXdwvzbxfuT4t8M9v//vjAH3KstZdCf2RSV+i89jpxpZ0b9mwJhzPI+j9O9mKgdQal7mK+hLbdYKTfXHWdhp8S8RHy5TqDA7LDjW7ict1lUBIWOvFlC490hBzmw2BGC5Wg6VVSKe8M2K3fWEBnDhlsno27D4ViGBs1NTaQQ296Rfd27GMtVOh3CXeaO3Dq9RegfNYQ
+sidebar_class_name: "post api-method"
+info_path: docs/api/clearing/simul-8-clearing
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/ccp/novate`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/ccp/novate"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The CCP substitutes itself for the counterparty: the answer carries the
+CCP's own trade reference and the novation status. A scene can reject the
+novation.
+
+# Errors
+Returns 422 when the scene is unknown.
+
+answer a trade novation with a CCP trade reference
+(MKT-6).
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./novate.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./novate.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

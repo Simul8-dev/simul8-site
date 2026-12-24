@@ -1,0 +1,75 @@
+---
+id: move-asset
+title: "`POST /v1/custody/move`"
+description: "The request names the account, the asset, the movement, the quantity (in"
+sidebar_label: "`POST /v1/custody/move`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVMFu2zAM/RWCO2wF3KQNCmzwrRt2GIZhQ5eekqBlbTbWZlOuRCUzAv/7QDtNs3YfsMN8sURR1HvkI3eotI6YL7BIUX3Z4SrDkmMRXKvOC+Y4rxgCPySOCkINR9CKgYrCJ9Fs3MTI+2XjN9zw48FDIlGnHbxxspRAW0jiNJ4ASTk43Oqvm8D3txO4hMAtk3J5MIKTwSlS8wQhsoKLSyEoU1u7gpSBJG45ZNCQFpWT9XBrJORIXkdwJTetV5aig8KLBip0spSlvIKPIfgQl3LFmoJEuJjNYFux/MEGXIQkP8Vv5YjxkRV8MPtSDoxdBPEKBK2PTt2GwYnymsPwLrVt3YGXR5gdlDw4WqCt06oMtKUa3nz5PD99ezLBDH3Lgawmn0rM0ZDdDCgww31u3lv98h0aQxa1pb1jOXJepj+i1XOHsai4Icx3fd+Pd13gEnMNiQdDbL1EjuY7Ozuz30tFHDLjkxa+YewzvJjNXjpf7xP0JIwxdz4c1IGGo2GtvDFrfTROLWmFOU4359N9iqYWAjN0cu/tHXVaM+b43TWpfpd/qJmCkzU+F/Czczgd5fG4rXyKnD3JZdBm4HWqSX3ooPVBqYZoUcyCGdauYIlsIKwjMMcvn+bw9QouWyoqPp1NzgxnyaLu3nH4q0Of4YZDHDGeT85Gk7FvSI5C3377+n0Oz/Nw+5zmUdn/t+w/0rLatVZB5V86bWtyYhVOobZqjfpe4OYcs8PwzYa+thlcWRfkC9zt7ijydaj73swPiUOH+WKV4YaCozvrgMWqz7BiKk1pix3+5A5z/DDK4XRuIMy9TgbmxUToV0fNZ1rDDO/2k6Txpd0JtLUpQ1vMcZhEdnuYD4NthzXJOtHafMeY9v0GKgA87A==
+sidebar_class_name: "post api-method"
+info_path: docs/api/clearing/simul-8-clearing
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/custody/move`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/custody/move"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The request names the account, the asset, the movement, the quantity (in
+raw units) and the `tx_ref`. A repeated `tx_ref` in the same request set is
+a duplicate answer, matching the custodian's idempotency contract.
+
+# Errors
+Returns 422 when the movement is unknown, the asset is unknown or the
+quantity is not a positive integer.
+
+apply one custody deposit or withdrawal (MKT-7).
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./move-asset.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./move-asset.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

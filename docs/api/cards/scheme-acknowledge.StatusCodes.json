@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"Acknowledgement produced"},"422":{"description":"Unknown channel or invalid acknowledgement"}}}

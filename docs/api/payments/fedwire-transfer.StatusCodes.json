@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"FedWire transfer acknowledged"},"422":{"description":"Invalid acknowledgement"}}}

@@ -1,0 +1,71 @@
+---
+id: answer-packet
+title: "`POST /v1/ouch/answer`"
+description: "# Errors"
+sidebar_label: "`POST /v1/ouch/answer`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNU9tu2kAQ/ZXV9KGtZDBQHqp9a6NWRRWiSohUyaBmsQe8xZ519oKDLP97NTZJgfQD6hd7Z2fG55yZ04BXOwcyARPSHNYRZOhSqyuvDYGEN+KLtca6Fd2iD5acmE4mos6RhM9RVCrdoxfaCTJe5PgkjO0uXIqEHA+0J1PTcEUrUuRqtMIQisX9zTfxYTgWmjYmUPbcqdY+7xockAK+dSsywV9kvJt/Xw6m74cQganQKgY6y0BC3/1XnwYRWHwM6Pxnkx1BNpAa8kieP1VVFTrtKuPfjnk24NIcSwWyadu2r9UWM5DeBuwCrjLk0HHuZDTi16VSy7+gxQvmjuYJURvBdDJ5XThXxdbYEl8YGvusWi8jMKISfW6YZmUcs6uUz0FCfBjHPLm4Zw8RaNoa/onXvkCQcKfLUHyUc2X36B1cD/jyWgw68cvu1NOJxNfZz7gjYmyGdoDk7VEoyvp7sUXMhOM2yhtGUOgUySGDIFUyhvlsKRa34lOl0hwHk+GIcWZIXm812n8mtBEc0Loe5Hg46kNMvlR01vrhx+JuKa5keLimeTb+/3ul/bFiVh6ffFwVShOzDrZgCv3IEziMeffZrtFp6dm3Oe+FTKBpNsrhvS3alsOPAe0RZLKO4KCsVhteimTdRpCjylj8pIE9HkHCTS/RYMkYOL0IjOWVW9r12Tqy/BDB5uSy0mRcY1XNDlQ1SOiMytWdd7pYA4WiXVA7zu178vMHK+OLjg==
+sidebar_class_name: "post api-method"
+info_path: docs/api/markets/simul-8-markets
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/ouch/answer`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/ouch/answer"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+# Errors
+Returns 422 when the packet is not hex or the scene is unknown.
+
+answer one OUCH 3.1 inbound packet with the venue's
+outbound packet (MKT-4).
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./answer-packet.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./answer-packet.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

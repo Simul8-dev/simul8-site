@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"`POST /v1/seeds` body.","required":["kind","row"],"properties":{"kind":{"type":"string","description":"What kind of seed this is."},"row":{"description":"The row's fields."}},"title":"CreateSeedRequest"}}},"required":true}}

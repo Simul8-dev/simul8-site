@@ -1,0 +1,73 @@
+---
+id: create-transfer
+title: "`POST /fdx/v6/transfers`"
+description: "The seeded provider accepts the transfer and answers a transfer id. A scene"
+sidebar_label: "`POST /fdx/v6/transfers`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVU8tu2zAQ/BVie2kB+VEjCAre3MchhyJF4pxso1mTa4uJtGRIyo4h6N+LlZLUiPsD9UXGYma5MzvbQsZdAr2ErX2GdQGWkokuZOcZNCxKUonIklUh+r2zFBUaQyEnlUtSOSKnrRTZKuR0oJgU/i07O1ZzlQwxrdggq0gPZLJyebziFX9QP2L0Ma34hnITOamL2UwdSuK+e89TLqmGH9kfuOc4dtlhJoWq9kxHVfs91cRZffw+X8xHl5/GUIAPFFFEXFnQYCJhpt+vY0EBkZ4aSvmrt0fQLRjPmTjLXwyhcqbnTh6SuNBCMiXVCLrtum7gukgWdI4N9YUUPCdKgp1Np/I59/HEK/EJugIuZrNz7N0gdlAP8mBNufSiI/iUoYCAuQQNk619nuwvJ6+NExTgeOulZXa5ItBw6+qm+qKvA/EG+dHxDt7v+ByiRr39PhCPto6RDSmLGVUk44ITr9/SkISN2YuplTPEieR9xlqe/3m1UNc3ah7QlDSajacyoiXObuso/hPQFbCnmIbZPo+nQ0mU18gnre9/Xd8u1JkH9+/1nSz3/41zPgbRnOk5T0KFjsWTJlYib0jDcMAF7C8F/paIdQGlhEYvoW03mOguVl0n5aeG4hH0cl3AHqPDjeRlue4KKAmtLGfZwiMdQcO3wcDRQqYQeNXINGeX0q1PsirrgQI2LxdWeyuciAe5PjyAhv5Mhd3fTV9roULeNbgT7NBTfn8Ai7mZFw==
+sidebar_class_name: "post api-method"
+info_path: docs/api/openbanking/simul-8-openbanking
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /fdx/v6/transfers`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/fdx/v6/transfers"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The seeded provider accepts the transfer and answers a transfer id. A scene
+can reject it.
+
+# Errors
+Returns 422 when the scene is unknown.
+
+initiate a money movement (DATA-6).
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./create-transfer.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./create-transfer.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

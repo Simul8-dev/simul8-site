@@ -1,0 +1,71 @@
+---
+id: scheme-acknowledge
+title: "`POST /v1/scheme/acknowledge`"
+description: "# Errors"
+sidebar_label: "`POST /v1/scheme/acknowledge`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNU01v2zAM/SsCd9kA5RM9DLp1xQ49DC36cRiSoFUtNtYiUy4lOwsM//eBdjekaX/AfLFNPVLv8ZEdZLtNYFZQWHYJNhocpoJ9nX0kMPBJfWeOnNZ0g7lhSupsuVT7EknlElVRWiIMyifV0I7inlTk4cQW8hvQbbFCyurZ+pDkZE2tDd7ZHHm6pjUJmLFA33raqlSUWL3P/nx9/nOy+DIFDbFGtsLu0oGBEf9whAcNjC8NpvwtugOYDopIGSnLp63r4IshffYricJuLGHBdH3fj7me0YHJ3OAQSHWkhEmwy/lcXm97dH5CtubomgId9BrOlsv3CfevrfrbvcjKj105FQ5CqcJcRhFbx5RBQ21zCQZm7WI2yp+9le/pOcql2eeAYODWV034ai4Gh08NPj5Uk9FUy04R5n3knf7nCDmV4w5JJeTWFygyW++QVZIS4idoCL5ASijXk63k9h+Xd+rqRp3XtihxspzOhaFDyv7ZI38I6DW0yGkkuJjOx5CorywdlX68vrq9Ux/34fFU6dEc/IdTnQ+1KMr4O8/qYD2J4oaD8B79XkG7AP068KDh2PONhlJmw6yg655swnsOfS/hlwb5AGa10dBa9vZJJmK16TWUaJ30f9XBDg9g4GJsz+ROqAg8NELp3cr0m6ORFAdAw9PrqlXRSQ7bvayh3YOBYWUle1igIdZBsLRt7FawY015/gBoI5Mz
+sidebar_class_name: "post api-method"
+info_path: docs/api/cards/simul-8-cards
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/scheme/acknowledge`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/scheme/acknowledge"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+# Errors
+Returns 422 when the channel is unknown or the acknowledgement fails the
+validator.
+
+the receiving scheme acknowledgement (PAY-1).
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./scheme-acknowledge.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./scheme-acknowledge.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,72 @@
+---
+id: answer-messages
+title: "`POST /v1/fix/answer`"
+description: "# Errors"
+sidebar_label: "`POST /v1/fix/answer`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVU9tu2zAM/RWBe9gGKJd6eRj0thUbVgxBhzYFBiTBqlh0rNWmXEnOBYb/vaAVrM26H5hfZNMkdc4hTwdRbwOoJRT2AGsJBkPubROtI1DwRnzx3vmwohuMracgZlkm9iWSiCUKSxvXkhE1hqC3KHJN5KLYoDCYO4NGOD8khhwJhQ0raumB3J7GK1qRprBHLxyh+Hr1U8zG2auOexvLocMOqcW3YUWujSml8LrGIN7Nvy9GmRR8fHg/BgmuQa+ZwJUBBemSX6eGASR4fGwxxM/OHEF1kDuKSJFfddNUNh9qJ78DK9BByEusNaiu7/tUaz0aUNG3OARC4yhg4NxsOuXjXMPFM3rxBzzzTQSglzDLstd1c10Vztf4LIbz4iRfEhQYUY2xdEy0cSGChEbHEhRMdheTwh4miT5IsFQ4viTaWCEouLV1W31Uc+0fMLIs57ef/xajYQj18JXYSOYwub67/CacN+hHSNEfhSaT/osC0YjAbXR0jKCyOVJABkG6Zgzzq4W4vhGfGp2XOMrGU8ZpkKItLPp/JvQSduhDAnkxnqYQc681vWh9/+P6diHOVbj/m+WL4f+fqx6PDZONeIiTptKWWIzWV0wtLcISdhcgB3fLkxfY5iUvi1pC1210wDtf9T2HH1v0R1DLtYSd9lZveFWW615CidrwSJYdPOARFFwm5UYLhsDpVctQXlmoX7/YUR4KSNicrFc7wzVe79mWeg8KBv9y9WCoIdZBpWnb6i3npp78PAFgXJwL
+sidebar_class_name: "post api-method"
+info_path: docs/api/markets/simul-8-markets
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/fix/answer`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/fix/answer"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+# Errors
+Returns 422 when the inbound message cannot be decoded or the scene is
+unknown.
+
+answer one FIX 4.2 inbound message with the venue's
+outbound frames (MKT-2, MKT-3).
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./answer-messages.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./answer-messages.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

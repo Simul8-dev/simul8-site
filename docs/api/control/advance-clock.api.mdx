@@ -1,0 +1,71 @@
+---
+id: advance-clock
+title: "`POST /v1/clock/advance`"
+description: "# Errors"
+sidebar_label: "`POST /v1/clock/advance`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNVcGS0zgQ/ZWu5sJWaZJMZqDAt9kptpYDBTXMnkJq6FjtWCBLRpIdQsr/vtW2QzIJcKD2sDnELknd/d7rp/YOE60jZgvMrc8/41Kh5pgHUyfjHWb4BF6F4EP84D6469nl9Hp2BdSk0gfzjeSMguv5HByvKZmWgXRLLmcFz2Zz0JRoRZGhIGObwBPJUvmWIZqqsZRYQzIVQ+HDhoKWJ6TSRGDXmuBdxS5NUKGvOfTVXmvMcKzxMEBWGPhLwzH96fUWsx3m3iV2SV6prq3J+8jppyiEdhjzkiuSt7StGTP0q0+cJzxl/vHd2/f3MG0vp32d6Vj1I6y83k7GsiawFvUi597pKPrVQdAmw7GvNm4cyhmXeM0BFRY+VJSGpefXZwDuSwbXVCsO4AsYE0Hy8AsFJ9h1CpNJVkrdDJBvBX+vTie7B9wpNNwvxNq7OACez2byOIcy8tewl/0/0llyH8j0yWGP6FRmdu2D0ajwe8CD8xsxSFFETg8/bcMYeAATUzBufdyEpukzn4PzG2fc+rElu7OSv9Hgv/0GCgqnrSwpworZ9X3WUARfQSoZNmTtoI8C4/aG6LE8luMHLM9ZGRcTuUSOfRNPITy9++sWrq6uXv7x2FC9k+7G5oibZLPiVHq5l7WP0t6aUokZnt0cVCjeuDvc1ldfqaol8dE9mXUKjSt8z2Is+17QvchuvUvB2zM6j7fholdrZOQD5ON6bclxBjFnR8H4qE5tpyAya9aw8cFqBaFxYL3IZ03OwjjboaNKIL15fQ9v7+Cmprzki/lkhgqNZpdMYTj88ECnsOUQB8yXk9mwJKJV5I5S/2zwnPI+mnT/kzE9ui7x1zStLRknBJtgBevgigW2lzI6xhGyd8ZSYSnmyRa42wmUf4LtOln+0nDYYrZYKmwpGFqJIRbLTmHJpEXpxQ4/81bMOahxcS8o5LhtBM3ZbOrUPuImz7lOvzy7PPK39AUVrsbvTOW1xASSAST/GfafKonu50G/tkNLbt3QWs4OOeX3L0amk8g=
+sidebar_class_name: "post api-method"
+info_path: docs/api/control/simul-8-control
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/clock/advance`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/clock/advance"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+# Errors
+
+401/403 authorization, 422 negative advance, 502 database failure.
+
+move simulated time forward for this environment.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./advance-clock.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./advance-clock.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

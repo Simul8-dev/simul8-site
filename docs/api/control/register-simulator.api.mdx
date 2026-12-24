@@ -1,0 +1,71 @@
+---
+id: register-simulator
+title: "`POST /v1/simulators`"
+description: "# Errors"
+sidebar_label: "`POST /v1/simulators`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzFVE1v2zAM/SsEd9kANV/rgMG3reihh6FDmmGHtFgZm4nVypIryUmzwP+9oB3XaVNsu80XyzQ/Ht+juMNIq4DJHIMuKkPR+YA3CjMOqddl1M5igu/g3Hvnw7W9tqej8fB09BGoirnz+jeJj4LTyQQqe2/dxsKSCm22Cj6NJpBRpAUFhiVpU3keSA7PKx0ie3CW4bkwLJ2HmOsAbNfaO1uwjQNU6Er2TZmLDBPsgn89B6JCzw8Vh/jVZVtMdpg6G9lGOVJZGp024cO7IO3sMKQ5FySnuC0ZE3SLO04jvu779vvl1QyG6/GwZ+cWFi7bwvsORgD6SwsfBnuA2nMmVLf8oOo5F8pLL31GzUGAsaWFEfdnjAvnDJM9Avkz55izBx0hRPJRajexA6xVV6tPE6LXdnWUZZbzXjeI+aEoCzbOrgJE1+TrIf9Tyj6PFjy1wqijkaDpnr+rzmPaSoi1ePV0RV9xYwils6ElZzIay+tP5TYUoJOIs6ZywTF3MkGlC6J1STHHBF/KiwplSqb9PJ0/UlEK5ANRBFTPbU/AATudsVao7dI1dO1bb1r+nJw5G70zR7y9/A0nrwRJ9/bSkOUEQsqWvHZBdT6cQWpceq8gMGecwcZ5kynwlQXjBKbRKdvQtGSpEEjfLmZwOYUvJaU5n0wGI1SoM7ZRLzX7Nx1qhWv2ocU8Hoxak3BbkD1I/eYlet30wZX939tmP9SRH+OwNKSttFV5IyDbkZnjenwodrMxcxmqZI67nQD44U1di/mhYr/FZH6jcE1ey/zIV60wZ8qE2vkO71mm6Kxl4GQmAMTdVALkaIHVNwezLOSiwsV+8RUukxhPG9k5tMEEmwUq0c3VaWw7NGRXFa3Et80pzxMY1hqL
+sidebar_class_name: "post api-method"
+info_path: docs/api/control/simul-8-control
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/simulators`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/simulators"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+# Errors
+
+401/403 authorization, 422 unknown family, 502 database failure.
+
+register one simulator for this environment.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./register-simulator.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./register-simulator.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

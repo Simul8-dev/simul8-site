@@ -1,0 +1,134 @@
+[
+  {
+    "type": "category",
+    "label": "control",
+    "link": {
+      "type": "doc",
+      "id": "api/control/simul-8-control"
+    },
+    "items": [
+      {
+        "type": "doc",
+        "id": "api/control/simul-8-control",
+        "label": "Overview",
+        "className": "api-overview"
+      },
+      {
+        "type": "category",
+        "label": "v1",
+        "link": {
+          "type": "doc",
+          "id": "api/control/advance-clock"
+        },
+        "items": [
+          {
+            "type": "category",
+            "label": "v1/clock",
+            "link": {
+              "type": "doc",
+              "id": "api/control/advance-clock"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/control/advance-clock",
+                "label": "`POST v1/clock/advance`",
+                "className": "api-method post"
+              },
+              {
+                "type": "doc",
+                "id": "api/control/get-clock",
+                "label": "`GET v1/clock`",
+                "className": "api-method get"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "doc",
+            "id": "api/control/health",
+            "label": "`GET v1/health`",
+            "className": "api-method get"
+          },
+          {
+            "type": "category",
+            "label": "v1/provider-configs",
+            "link": {
+              "type": "doc",
+              "id": "api/control/list-provider-configs"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/control/list-provider-configs",
+                "label": "`GET v1/provider-configs`",
+                "className": "api-method get"
+              },
+              {
+                "type": "doc",
+                "id": "api/control/configure-provider",
+                "label": "`POST v1/provider-configs`",
+                "className": "api-method post"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "category",
+            "label": "v1/scenarios",
+            "link": {
+              "type": "doc",
+              "id": "api/control/list-scenarios"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/control/list-scenarios",
+                "label": "`GET v1/scenarios`",
+                "className": "api-method get"
+              },
+              {
+                "type": "doc",
+                "id": "api/control/create-scenario",
+                "label": "`POST v1/scenarios`",
+                "className": "api-method post"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "category",
+            "label": "v1/seeds",
+            "link": {
+              "type": "doc",
+              "id": "api/control/list-seeds"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/control/list-seeds",
+                "label": "`GET v1/seeds`",
+                "className": "api-method get"
+              },
+              {
+                "type": "doc",
+                "id": "api/control/create-seed",
+                "label": "`POST v1/seeds`",
+                "className": "api-method post"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "doc",
+            "id": "api/control/register-simulator",
+            "label": "`POST v1/simulators`",
+            "className": "api-method post"
+          }
+        ],
+        "collapsed": true
+      }
+    ],
+    "collapsed": true
+  }
+]

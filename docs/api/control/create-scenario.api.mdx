@@ -1,0 +1,72 @@
+---
+id: create-scenario
+title: "`POST /v1/scenarios`"
+description: "# Errors"
+sidebar_label: "`POST /v1/scenarios`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNVE1v2zAM/SsCd1U+1wGDb1tRYD0MHdrslBarYjGxWllyKTlZFvi/D5QdN00CrMf5ZNMkH9/TE3cQ1SpANoeQo1NkfIAHCRpDTqaKxjvI4IO4IvIU7t29uxhPRhfjj0LVsfBk/ijOkeJiOhXOu4HGiFQaZ0I0uWibCE+ids/Ob5xYqtLYrbx3n8ZToVVUCxVQLJWxNeGQAQhXJkQkocRxs3bAIUjwFVJCvtaQQU6oIv7aJ4AEwpcaQ/zq9RayHeTeRXSRX1VVWZOn2tFTYHo7CHmBpeK3uK0QMvCLJ8wjHOvw+OPmbiZG68moF+tRLLzeDjtIQ6hZy5YlSAimrK2KnkCCUyVyKDVkkStiGtFgYOg3UP0kIZJxq5NJvtWlcgNCpdXCojj4OYRG7vH/2WZWYHciIhbYKywWaL1bBRF9apcmf1ezvgOXpNqO7jHBlH3OLG1RL9v7UPfpb1loMmsMQ2gaCdFEy10uk1XuupTb1ibQcMrrAUaqMQVC5V1oj2c6npwn0cNtVBCtE3WCLDEWnu1Z+cBeqlQsIIM39gEJbMLbV7te/VZlZfEUq+e/P9zXSHs+r98H8u2DjQTjlj7p2Ulxx1mfs0vvInl7Iuzb32LQatsrnXfxyiqHWa9CkPsc1CK3Pn+WIiBq1GLjyWopqHbCeh7TmhxdSFQ7Bt+vZ+LmVnypVF7gYDocgwSj0UWzNEhnExoJa6TQzjwZjtsQS14qd9D63N095nywKP7Dndfdg4i/46iyyjgmWpPluVtvzWE9SRvmYJMXbL5sDrsdo/4k2zQcfqmRtpDNHySsFRneIvzVSChQadZ6voNnZJtdtpoMZozP6bbmOU4WafNw4HlWGyQsugVces01pDa8KdUGMkhbnKvT9UqxHVjlVrVacW7bk5+/a0VOHw==
+sidebar_class_name: "post api-method"
+info_path: docs/api/control/simul-8-control
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/scenarios`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/scenarios"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+# Errors
+
+401/403 authorization, 422 non-deterministic script or unknown family,
+502 database failure.
+
+register a deterministic scenario.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./create-scenario.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./create-scenario.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"The venue's outbound FIX frames"},"422":{"description":"Malformed message or unknown scene"}}}

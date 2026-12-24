@@ -1,0 +1,72 @@
+---
+id: configure-provider
+title: "`POST /v1/provider-configs`"
+description: "# Errors"
+sidebar_label: "`POST /v1/provider-configs`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVk1vGzcQ/SuD6aE2QMmy6gLF3tIgBx8KB4qLHmTDopYjLWMuyZBcKaqg/x7MfumzQVG4KKqTljuceW/mPXK3mOQyYjbFqMvKyORCxGeBimIetE/aWczwB/gQggvxyT7Zu9Htzd3oJ5BVKlzQf0qOEXA3HkNlX61bW1jIUpuNgJ9HY1AyybmMBAupTRVoyDlyZxd6WQUCCX1dkBEk+OBWWlGAhQuQCh2fLNmVDs6WZBNcpYLA+TTQ9noI94pK7xK/8BRgdkV29aKVaBFcz4Yo0HkKNch7hRn2pV+6Sigw0JeKYvrVqQ1mW47hnPxXem90Xm+/+Ry5GVuMeUGl5H9p4wkzdPPPlCc87drs48OnR7hZ3d50pQZN9TiDuVMbGACzOaD3Y9zz74DWtYctSB1I8bAafiiwC3951Vbx4HxgvklTZIBk5dzwlh7r3DlD0p6B/aOgVFCoER2MxMY1hdgPo20saNs8HmAf4k50uPblYgraLs+qPR5VaZPOSdtlz5tUnbEn2Kxz6vNUl5sGjVZ4+i4A2USBVNv0KEuCWEhP/HisMWkCSbXZI+n4EwSSpq92jK8ewN8i3qPlLacSAB37wtyOKxouhzBLa220mwmYSW/jTDzZmcxLeql8TIFkyW+cVvnseoi7ncCkk2EY7zsOH9uik0bquOOovaRSqKheiN7Z2IhnPBpdbnfjP1jLCIFyFxQpFG/lmgdLbObBYU/agk2x5gzYq4eHFWs5Xp/aRDOu5kxA8VemOdeY6H3znxuqBX9BVwsXSpkww6qq2V0Y09qygt7So3WCf4Jn4tag/x1Hv40Nj46dAwN1vmmMNKkVyObhmJJS4fhS8S6ykL1MBWZ46cRHgWyEyf6i+fBVlp5LHIiKXbgf0B78CbvuBc/CLlxNt4X7iQf2S/be2RScOeN9/Lo7C/sh5+26N9JSBjEnK4N2UXQxpCA3Ln8VEIkUKVi7YJSAUFkwjqEanZONNS0rS4b02/0jPEzgnZd5QYPxcIQsIbJJLzSFiwE7gSsKscF8Oxw1S9zlUtqD1N+5YU+pH9zq/+/PmVbYib6mG2+kttyaKhim2AhwiqvbA9H0EnwWWLBQsylut0zi92B2O17+UlHYYDZ9FriSQbMa+WknsCDJn0jZdIuvtGkuFAY4eGQYHG4qhnN24u9Et+NdnpNP3419PvASjxQFzttvsdIp3hPkms92ucYM62863l2fyPXaFo20y0ouObbJyb9vr1LTcg==
+sidebar_class_name: "post api-method"
+info_path: docs/api/control/simul-8-control
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/provider-configs`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/provider-configs"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+# Errors
+
+401/403 authorization, 422 unknown family, 502 database failure.
+
+configure a simulator as a provider for this
+environment (the opt-in). Idempotent per `(env_id, family)`.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./configure-provider.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./configure-provider.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

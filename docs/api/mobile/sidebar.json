@@ -1,0 +1,25 @@
+[
+  {
+    "type": "category",
+    "label": "mobile",
+    "link": {
+      "type": "doc",
+      "id": "api/mobile/simul-8-mobile"
+    },
+    "items": [
+      {
+        "type": "doc",
+        "id": "api/mobile/simul-8-mobile",
+        "label": "Overview",
+        "className": "api-overview"
+      },
+      {
+        "type": "doc",
+        "id": "api/mobile/health",
+        "label": "`GET v1/health`",
+        "className": "api-method get"
+      }
+    ],
+    "collapsed": true
+  }
+]

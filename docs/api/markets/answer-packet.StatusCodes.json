@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"The venue's outbound OUCH packet"},"422":{"description":"Malformed packet or unknown scene"}}}

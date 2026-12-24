@@ -1,0 +1,75 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Simul8:Identity",
+    "description": "Simul8:Identity - the enterprise OIDC/SAML identity provider simulator",
+    "license": {
+      "name": "MIT OR Apache-2.0",
+      "identifier": "MIT OR Apache-2.0"
+    },
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/.well-known/openid-configuration": {
+      "get": {
+        "tags": [
+          "oidc"
+        ],
+        "summary": "`GET /.well-known/openid-configuration`",
+        "operationId": "discovery",
+        "responses": {
+          "200": {
+            "description": "The OIDC discovery document"
+          }
+        },
+        "description": "Discovery .\n\nthe OIDC discovery document."
+      }
+    },
+    "/jwks": {
+      "get": {
+        "tags": [
+          "oidc"
+        ],
+        "summary": "`GET /jwks`",
+        "operationId": "jwks",
+        "responses": {
+          "200": {
+            "description": "The JWKS document"
+          }
+        },
+        "description": "Jwks .\n\nthe JWKS document the platform verifies id_tokens against."
+      }
+    },
+    "/saml/metadata": {
+      "get": {
+        "tags": [
+          "saml"
+        ],
+        "summary": "`GET /saml/metadata`",
+        "operationId": "metadata",
+        "responses": {
+          "200": {
+            "description": "The IdP SAML metadata XML"
+          }
+        },
+        "description": "Metadata .\n\nthe IdP metadata document (entity descriptor with\nthe SSO endpoint)."
+      }
+    },
+    "/v1/health": {
+      "get": {
+        "tags": [
+          "health"
+        ],
+        "summary": "`GET /v1/health`",
+        "operationId": "health",
+        "responses": {
+          "200": {
+            "description": "Service is alive"
+          }
+        },
+        "description": "Health .\n\nliveness probe."
+      }
+    }
+  },
+  "components": {}
+}

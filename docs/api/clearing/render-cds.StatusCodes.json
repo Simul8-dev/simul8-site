@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"The rendered CDS transmission"},"422":{"description":"Malformed trade set"}}}

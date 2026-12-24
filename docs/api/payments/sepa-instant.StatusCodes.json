@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"SEPA instant transfer acknowledged"},"422":{"description":"Invalid acknowledgement"}}}

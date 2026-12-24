@@ -1,0 +1,43 @@
+[
+  {
+    "type": "category",
+    "label": "identity",
+    "link": {
+      "type": "doc",
+      "id": "api/identity/simul-8-identity"
+    },
+    "items": [
+      {
+        "type": "doc",
+        "id": "api/identity/simul-8-identity",
+        "label": "Overview",
+        "className": "api-overview"
+      },
+      {
+        "type": "doc",
+        "id": "api/identity/discovery",
+        "label": "`GET .well-known/openid-configuration`",
+        "className": "api-method get"
+      },
+      {
+        "type": "doc",
+        "id": "api/identity/jwks",
+        "label": "`GET jwks`",
+        "className": "api-method get"
+      },
+      {
+        "type": "doc",
+        "id": "api/identity/metadata",
+        "label": "`GET saml/metadata`",
+        "className": "api-method get"
+      },
+      {
+        "type": "doc",
+        "id": "api/identity/health",
+        "label": "`GET v1/health`",
+        "className": "api-method get"
+      }
+    ],
+    "collapsed": true
+  }
+]

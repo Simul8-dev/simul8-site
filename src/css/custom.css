@@ -1,0 +1,5 @@
+/* Engine theme CSS loads via the engine config factory (theme.customCss). */
+
+:root {
+  --site-accent: #B85C8E;
+}

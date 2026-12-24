@@ -1,0 +1,111 @@
+[
+  {
+    "type": "category",
+    "label": "data",
+    "link": {
+      "type": "doc",
+      "id": "api/data/simul-8-data"
+    },
+    "items": [
+      {
+        "type": "doc",
+        "id": "api/data/simul-8-data",
+        "label": "Overview",
+        "className": "api-overview"
+      },
+      {
+        "type": "category",
+        "label": "v1",
+        "link": {
+          "type": "doc",
+          "id": "api/data/instruments"
+        },
+        "items": [
+          {
+            "type": "category",
+            "label": "v1/collateral",
+            "link": {
+              "type": "doc",
+              "id": "api/data/instruments"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/data/instruments",
+                "label": "`GET v1/collateral/instruments`",
+                "className": "api-method get"
+              },
+              {
+                "type": "doc",
+                "id": "api/data/reading",
+                "label": "`POST v1/collateral/reading`",
+                "className": "api-method post"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "doc",
+            "id": "api/data/health",
+            "label": "`GET v1/health`",
+            "className": "api-method get"
+          },
+          {
+            "type": "category",
+            "label": "v1/mdoc",
+            "link": {
+              "type": "doc",
+              "id": "api/data/request-description"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/data/request-description",
+                "label": "`GET v1/mdoc/request`",
+                "className": "api-method get"
+              },
+              {
+                "type": "doc",
+                "id": "api/data/verify",
+                "label": "`POST v1/mdoc/verify`",
+                "className": "api-method post"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "category",
+            "label": "v1/watchlist",
+            "link": {
+              "type": "doc",
+              "id": "api/data/screen"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/data/screen",
+                "label": "`GET v1/watchlist/screen/{subject}`",
+                "className": "api-method get"
+              },
+              {
+                "type": "doc",
+                "id": "api/data/snapshot",
+                "label": "`GET v1/watchlist/snapshot`",
+                "className": "api-method get"
+              },
+              {
+                "type": "doc",
+                "id": "api/data/update",
+                "label": "`POST v1/watchlist/update`",
+                "className": "api-method post"
+              }
+            ],
+            "collapsed": true
+          }
+        ],
+        "collapsed": true
+      }
+    ],
+    "collapsed": true
+  }
+]

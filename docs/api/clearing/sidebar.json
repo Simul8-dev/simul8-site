@@ -1,0 +1,105 @@
+[
+  {
+    "type": "category",
+    "label": "clearing",
+    "link": {
+      "type": "doc",
+      "id": "api/clearing/simul-8-clearing"
+    },
+    "items": [
+      {
+        "type": "doc",
+        "id": "api/clearing/simul-8-clearing",
+        "label": "Overview",
+        "className": "api-overview"
+      },
+      {
+        "type": "category",
+        "label": "v1",
+        "link": {
+          "type": "doc",
+          "id": "api/clearing/render-cds"
+        },
+        "items": [
+          {
+            "type": "category",
+            "label": "v1/ccp",
+            "link": {
+              "type": "doc",
+              "id": "api/clearing/render-cds"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/clearing/render-cds",
+                "label": "`POST v1/ccp/cds`",
+                "className": "api-method post"
+              },
+              {
+                "type": "doc",
+                "id": "api/clearing/novate",
+                "label": "`POST v1/ccp/novate`",
+                "className": "api-method post"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "category",
+            "label": "v1/custody",
+            "link": {
+              "type": "doc",
+              "id": "api/clearing/balances"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/clearing/balances",
+                "label": "`GET v1/custody/balances`",
+                "className": "api-method get"
+              },
+              {
+                "type": "doc",
+                "id": "api/clearing/move-asset",
+                "label": "`POST v1/custody/move`",
+                "className": "api-method post"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "doc",
+            "id": "api/clearing/health",
+            "label": "`GET v1/health`",
+            "className": "api-method get"
+          },
+          {
+            "type": "category",
+            "label": "v1/regulatory",
+            "link": {
+              "type": "doc",
+              "id": "api/clearing/jurisdictions"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/clearing/jurisdictions",
+                "label": "`GET v1/regulatory/jurisdictions`",
+                "className": "api-method get"
+              },
+              {
+                "type": "doc",
+                "id": "api/clearing/report",
+                "label": "`POST v1/regulatory/report`",
+                "className": "api-method post"
+              }
+            ],
+            "collapsed": true
+          }
+        ],
+        "collapsed": true
+      }
+    ],
+    "collapsed": true
+  }
+]

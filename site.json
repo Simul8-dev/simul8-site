@@ -1,0 +1,222 @@
+{
+  "vertical": "simul8",
+  "name": "Simul8",
+  "org": "Simul8-dev",
+  "domain": "simul.sentin8.dev",
+  "tagline": "Autonomous, Quantum-Safe, Ultra-Low-Latency External Platform Simulation",
+  "heroEyebrow": "Open-Source Platform Simulators",
+  "heroTitle": "Simul8: Autonomous, Quantum-Safe, Ultra-Low-Latency External Platform Simulation",
+  "heroDescription": "Every outside party the platform and its verticals depend on - mobile networks and SMS, card networks and payment schemes, identity verifiers, certificate authorities, watchlists, market venues and regulatory portals - as enrolled services speaking each party's own wire protocol, driven by deterministic scenarios an operator controls.",
+  "accent": "#B85C8E",
+  "pillarsLead": "Simul8 inherits the Sentin8 security model by construction and adds the guarantee that makes simulation trustworthy: a simulator is the outside world, never a dependency of the platform.",
+  "pillars": [
+    {
+      "title": "The external-party rule",
+      "summary": "No platform or vertical service imports Simul8, calls its management API, or holds a compile-time dependency on it. The service's existing outside-party adapter is unchanged: the simulator stands in at the party's own address and speaks the party's own protocol."
+    },
+    {
+      "title": "Each environment opts in",
+      "summary": "An environment adopts a simulator by adding the same provider configuration it would add for the real outside party - a gateway row, a modem row, a push provider row, an ACME upstream directory, an enterprise connection, a payments integration. Nothing defaults to a simulator."
+    },
+    {
+      "title": "Deterministic by contract",
+      "summary": "A scenario is a pure script: the same inputs produce the same bytes, with no wall clock and no randomness in the script core. A test can rely on the bytes, and a run can be replayed."
+    },
+    {
+      "title": "Fail closed, never counterfeit",
+      "summary": "A simulator answers only where an environment enabled it and refuses with a typed 503 otherwise. It holds no production credential and never mints a real identity, token, or certificate."
+    },
+    {
+      "title": "The control plane stays off the wire",
+      "summary": "Scenario and clock state reach the family services over MemBus and are cached there. A protocol handler never waits on the control plane, so the outside party keeps answering when the control plane is unreachable."
+    }
+  ],
+  "units": [
+    {
+      "slug": "control",
+      "kind": "service",
+      "name": "Simul8:Control",
+      "repo": "simul8-control",
+      "org": "Simul8-dev",
+      "summary": "The simulator control plane: the simulator registry, the deterministic scenario registry, the simulated clock, the seeded synthetic world, the message log (run record), and per-environment opt-in state.",
+      "scopes": [
+        "simul8:control:simulator:read",
+        "simul8:control:simulator:write"
+      ]
+    },
+    {
+      "slug": "mobile",
+      "kind": "service",
+      "name": "Simul8:Mobile",
+      "repo": "simul8-mobile",
+      "org": "Simul8-dev",
+      "summary": "The GSM modem AT bridge, the SMSC, and the SMS aggregator endpoints (Twilio, AWS SNS, VoIP.ms) at the providers' own paths - deterministic modem state and PDU codecs.",
+      "scopes": [
+        "simul8:mobile:simulator:read",
+        "simul8:mobile:simulator:write"
+      ]
+    },
+    {
+      "slug": "mail",
+      "kind": "service",
+      "name": "Simul8:Mail",
+      "repo": "simul8-mail",
+      "org": "Simul8-dev",
+      "summary": "The HTTP SMTP relay gateway the post smtp_relay contract posts to, and a signed webhook receiver (HMAC plus timestamp verification) for the deliveries auth and billing send.",
+      "scopes": [
+        "simul8:mail:simulator:read",
+        "simul8:mail:simulator:write"
+      ]
+    },
+    {
+      "slug": "push",
+      "kind": "service",
+      "name": "Simul8:Push",
+      "repo": "simul8-push",
+      "org": "Simul8-dev",
+      "summary": "The device-push provider endpoints the platform already calls: APNs POST /3/device/{token} with the apns-id response header, and FCM v1 POST /v1/projects/{project}/messages:send.",
+      "scopes": [
+        "simul8:push:simulator:read",
+        "simul8:push:simulator:write"
+      ]
+    },
+    {
+      "slug": "pki",
+      "kind": "service",
+      "name": "Simul8:Pki",
+      "repo": "simul8-pki",
+      "org": "Simul8-dev",
+      "summary": "The RFC 8555 ACME directory the upstream relay drives and the Cloudflare-compatible DNS provider API certificate validation uses - real certificate shapes under the simulator's own root.",
+      "scopes": [
+        "simul8:pki:simulator:read",
+        "simul8:pki:simulator:write"
+      ]
+    },
+    {
+      "slug": "identity",
+      "kind": "service",
+      "name": "Simul8:Identity",
+      "repo": "simul8-identity",
+      "org": "Simul8-dev",
+      "summary": "The enterprise identity provider: an OpenID Connect provider (discovery, authorize, token, JWKS, userinfo) with a real ES256 id_token, and a SAML identity provider (metadata, SSO redirect, response shape).",
+      "scopes": [
+        "simul8:identity:simulator:read",
+        "simul8:identity:simulator:write"
+      ]
+    },
+    {
+      "slug": "cards",
+      "kind": "service",
+      "name": "Simul8:Cards",
+      "repo": "simul8-cards",
+      "org": "Simul8-dev",
+      "summary": "The card network, scheme and token service provider: ISO 8583 authorisation, the ISO 20022 caaa acceptor flow, the scheme debit rail, the EMV token service, and receiving scheme acknowledgements.",
+      "scopes": [
+        "simul8:cards:simulator:read",
+        "simul8:cards:simulator:write"
+      ]
+    },
+    {
+      "slug": "payments",
+      "kind": "service",
+      "name": "Simul8:Payments",
+      "repo": "simul8-payments",
+      "org": "Simul8-dev",
+      "summary": "The outbound payment scheme and bank rail outside world: receiving scheme acknowledgement and payment return, SEPA Credit Transfer, SEPA Instant / TIPS, FedWire, and the SWIFT AGI receive indication mapping.",
+      "scopes": [
+        "simul8:payments:simulator:read",
+        "simul8:payments:simulator:write"
+      ]
+    },
+    {
+      "slug": "data",
+      "kind": "service",
+      "name": "Simul8:Data",
+      "repo": "simul8-data",
+      "org": "Simul8-dev",
+      "summary": "The external data feeds: an ISO/IEC 18013-5 mobile document verifier (mDL and PID), a sanctions and PEP watchlist feed (snapshot, lookup, update), and a securities position and price feed for collateral valuation.",
+      "scopes": [
+        "simul8:data:simulator:read",
+        "simul8:data:simulator:write"
+      ]
+    },
+    {
+      "slug": "clearing",
+      "kind": "service",
+      "name": "Simul8:Clearing",
+      "repo": "simul8-clearing",
+      "org": "Simul8-dev",
+      "summary": "The post-trade outside world: the clearing house / CCP CDS transmission and trade novation answer, the crypto custodian deposits and withdrawals, and the six regulatory reporting portals.",
+      "scopes": [
+        "simul8:clearing:simulator:read",
+        "simul8:clearing:simulator:write"
+      ]
+    },
+    {
+      "slug": "markets",
+      "kind": "service",
+      "name": "Simul8:Markets",
+      "repo": "simul8-markets",
+      "org": "Simul8-dev",
+      "summary": "The venue outside world: the ITCH-style venue feed over a TCP listener with scripted price paths, the FIX 4.2 venue / broker session, and the OUCH 3.1 order-entry venue.",
+      "scopes": [
+        "simul8:markets:simulator:read",
+        "simul8:markets:simulator:write"
+      ]
+    },
+    {
+      "slug": "openbanking",
+      "kind": "service",
+      "name": "Simul8:Openbanking",
+      "repo": "simul8-openbanking",
+      "org": "Simul8-dev",
+      "summary": "The open-finance provider surface: the FDX v6 accounts, transactions, payment networks, customers, consent introspection and revocation, transfers, capability and availability, over a deterministic seeded world.",
+      "scopes": [
+        "simul8:openbanking:simulator:read",
+        "simul8:openbanking:simulator:write"
+      ]
+    }
+  ],
+  "apps": [
+    {
+      "slug": "console",
+      "kind": "app",
+      "name": "Simul8:Console",
+      "repo": "simul8-console",
+      "org": "Simul8-dev",
+      "summary": "The operator console: per-family simulator status and enable switch, the scenario picker, the seeded world, the live message log, the simulated clock, and the per-environment provider opt-in."
+    }
+  ],
+  "sdks": [
+    {
+      "slug": "sdk",
+      "kind": "sdk",
+      "name": "simul8-sdk",
+      "repo": "simul8-sdk",
+      "org": "Simul8-dev",
+      "summary": "The namespace facade, the simulator/scenario/run wire contracts, the SDUI page builders, and the shared simulator runtime every family service is built from.",
+      "href": "/docs/sdk/"
+    }
+  ],
+  "showcaseTitle": "Composed on the Sentin8 platform",
+  "showcaseLead": "Simul8 contains no platform infrastructure of its own - identity, authorization, events, storage, scheduling, and supervision come from the platform services.",
+  "showcase": [
+    {
+      "slug": "sentin8",
+      "name": "Sentin8 - the platform",
+      "chip": "sentin8.dev",
+      "accent": "#D4AF37",
+      "summary": "Identity, events, storage, workflows, scheduling - everything Simul8 does not rebuild.",
+      "href": "https://sentin8.dev/"
+    },
+    {
+      "slug": "serv8",
+      "name": "Serv8",
+      "chip": "serv.sentin8.dev",
+      "accent": "#4A7C9B",
+      "summary": "The service-management extension: the governance core for agents and operators.",
+      "href": "https://serv.sentin8.dev/"
+    }
+  ],
+  "crossrefs": []
+}

@@ -1,0 +1,70 @@
+---
+id: iso-20022-authorise
+title: "`POST /v1/iso20022/authorise`"
+description: "# Errors"
+sidebar_label: "`POST /v1/iso20022/authorise`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNU8lu20AM/ZUBe2mB8RIhh0K31O0hhyJFlpNjJIyGjqaWOApnJNcQ9O8FJRd1k3xAdRmB63uPZA8JnyPkayhQXISNBUexEN8kHxhy+GC+iQSJ93xNqRWO5jzLzL4kNqkkEwtiMvsgzvhoWt5x2LMJMjqxDi2nRdGKEBcHjfDcYeXd/J7vuanwYAKTuby5MtlymWVGQZgkyBELBXCs/3F1cf11ln2ag4XQkKD6Lh3k4GMYMx+wTWUQHwksCL20FNOX4A6Q91AETsRJf7FpKl+M6YufUQn2EIuSaoS8H4ZhyvVCDvIkLY2G2ASOFDU2Wy71+Vei1fuglR45GCycZ9nbrLujVlNwEFNjtQ1SkzNbT5UDRVNTKoPybEJMYKHBVEIOi+5s8Yf54pS5523QVsmniiCHG1+31ed8Nc729WhPnWY2TmzUnyntg+ysGZUhg+xMCjtiE0k6X5BpJHTekZioJTAFAQuVL4gjaXvGWrt/v7w1V9fmosGipFk2XypCR5z81pO8GzBY6EjiBPBsvpxMyr5GPin9+OPq5ta8r8Pja6YnK/D/7XM6NEoo0a+0aCr0rIRbqRT2NO41dGeq3JEoWPg78o2FUlcjX0PfP2GkO6mGQc0vLckB8vXGQofi8UkXYr0ZLJSETuVf97Cjgy7wpM7sVqFoeNUqpDfHMmxONlIHABaejkdWB6c5gns9QNxDDuOxavZ4OqOthwr5ucVnjZ1q6vcbZWmG4w==
+sidebar_class_name: "post api-method"
+info_path: docs/api/cards/simul-8-cards
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/iso20022/authorise`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/iso20022/authorise"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+# Errors
+Returns 422 when the scene word is unknown or the amount/currency is invalid.
+
+play one ISO 20022 card transaction scene (CARD-2).
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./iso-20022-authorise.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./iso-20022-authorise.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,88 @@
+[
+  {
+    "type": "category",
+    "label": "markets",
+    "link": {
+      "type": "doc",
+      "id": "api/markets/simul-8-markets"
+    },
+    "items": [
+      {
+        "type": "doc",
+        "id": "api/markets/simul-8-markets",
+        "label": "Overview",
+        "className": "api-overview"
+      },
+      {
+        "type": "category",
+        "label": "v1",
+        "link": {
+          "type": "doc",
+          "id": "api/markets/itches"
+        },
+        "items": [
+          {
+            "type": "category",
+            "label": "v1/feed",
+            "link": {
+              "type": "doc",
+              "id": "api/markets/itches"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/markets/itches",
+                "label": "`POST v1/feed/itches`",
+                "className": "api-method post"
+              },
+              {
+                "type": "doc",
+                "id": "api/markets/script",
+                "label": "`POST v1/feed/script`",
+                "className": "api-method post"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "category",
+            "label": "v1/fix",
+            "link": {
+              "type": "doc",
+              "id": "api/markets/answer-messages"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/markets/answer-messages",
+                "label": "`POST v1/fix/answer`",
+                "className": "api-method post"
+              },
+              {
+                "type": "doc",
+                "id": "api/markets/parse-frame",
+                "label": "`POST v1/fix/parse`",
+                "className": "api-method post"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "doc",
+            "id": "api/markets/health",
+            "label": "`GET v1/health`",
+            "className": "api-method get"
+          },
+          {
+            "type": "doc",
+            "id": "api/markets/answer-packet",
+            "label": "`POST v1/ouch/answer`",
+            "className": "api-method post"
+          }
+        ],
+        "collapsed": true
+      }
+    ],
+    "collapsed": true
+  }
+]

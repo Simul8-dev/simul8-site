@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"The computed reading"},"422":{"description":"Malformed position or price"}}}

@@ -1,0 +1,71 @@
+---
+id: iso-8583-authorise
+title: "`POST /v1/iso8583/authorise`"
+description: "# Errors"
+sidebar_label: "`POST /v1/iso8583/authorise`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNU0tv2zAM/isEd9kA5bkOKHTruh16GDr0cUqCVbWYWossuZTsLDP83wfaAZa1/QHzxQbNx/cgO8zmKaFeYWHYJtwotJQKdnV2MaDGd/CVOXJahxvKDYcEZ8sl7EsKkEuCVFAg2Ee24BI0YRfiPkBkMNAa3xDYSAlCzLB1GVxO67B15O10Hdah9uYAMRBc3V7D+afzj2CaXEZ2v41MPzZ/f3lx82Wy+DBFhbEmHv5dWdToUpSqH8eqRKiQ6bmhlD9He0DdYRFDppDl09S1d8VQPfuZhFyHqSipMqi7vu/HWsdkUWduaAikOoZESXKX87m8/pXn4g3AQoss9grPlsvXJfdHkcbkyFAZv41ckYVBGhQoFeUyCsc6powKa5NL1DhrF7Mj69kpaxe2USZllz2hxltXNf5cXw6evrT09CdMBhvFfAiU95F3CgZVCEywkOOOAiTi1hUENcfWWWJI0sLkyKjQu4JCIhkfTCXTv13dwfUNXNSmKGmynM4FoaWQ3dYRv5nQK2yJ0whwMZ2PISFfmXDS+uH79e0dvCnDw0uiJ+7/Z2ucD7WQyfQrz2pvXBCyDXvBPDq9wnYhqo0kUeFftzcKS1kKvcKuezSJ7tn3vYSfG+ID6tVGYWvYmUfZhdWmV1iSsaL8qsMdHVDj5ajM5E6QSLpvBNGrG+k3J7so2qPCx+NtVdFKDZu93J3Zo8bhRKV6uJgh1qE34akxT5I79pTnD/vVg5I=
+sidebar_class_name: "post api-method"
+info_path: docs/api/cards/simul-8-cards
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/iso8583/authorise`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/iso8583/authorise"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+# Errors
+Returns 422 when the scene word is unknown or a value does not fit its
+field.
+
+play one ISO 8583 authorization scene (CARD-1).
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./iso-8583-authorise.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./iso-8583-authorise.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

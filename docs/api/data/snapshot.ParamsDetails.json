@@ -1,0 +1,1 @@
+{"parameters":[{"name":"kind","in":"query","description":"sanction | pep","required":false,"schema":{"type":"string"}}]}

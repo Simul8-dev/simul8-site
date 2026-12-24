@@ -1,0 +1,98 @@
+{
+  "control": {
+    "specPath": "openapi/control-spec.json",
+    "outputDir": "docs/api/control",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "mobile": {
+    "specPath": "openapi/mobile-spec.json",
+    "outputDir": "docs/api/mobile",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "mail": {
+    "specPath": "openapi/mail-spec.json",
+    "outputDir": "docs/api/mail",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "push": {
+    "specPath": "openapi/push-spec.json",
+    "outputDir": "docs/api/push",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "pki": {
+    "specPath": "openapi/pki-spec.json",
+    "outputDir": "docs/api/pki",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "identity": {
+    "specPath": "openapi/identity-spec.json",
+    "outputDir": "docs/api/identity",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "cards": {
+    "specPath": "openapi/cards-spec.json",
+    "outputDir": "docs/api/cards",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "payments": {
+    "specPath": "openapi/payments-spec.json",
+    "outputDir": "docs/api/payments",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "data": {
+    "specPath": "openapi/data-spec.json",
+    "outputDir": "docs/api/data",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "clearing": {
+    "specPath": "openapi/clearing-spec.json",
+    "outputDir": "docs/api/clearing",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "markets": {
+    "specPath": "openapi/markets-spec.json",
+    "outputDir": "docs/api/markets",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "openbanking": {
+    "specPath": "openapi/openbanking-spec.json",
+    "outputDir": "docs/api/openbanking",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+[
+  {
+    "type": "category",
+    "label": "mail",
+    "link": {
+      "type": "doc",
+      "id": "api/mail/simul-8-mail"
+    },
+    "items": [
+      {
+        "type": "doc",
+        "id": "api/mail/simul-8-mail",
+        "label": "Overview",
+        "className": "api-overview"
+      },
+      {
+        "type": "doc",
+        "id": "api/mail/health",
+        "label": "`GET v1/health`",
+        "className": "api-method get"
+      }
+    ],
+    "collapsed": true
+  }
+]

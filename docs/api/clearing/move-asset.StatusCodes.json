@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"The movement outcome"},"422":{"description":"Unknown movement, asset or quantity"}}}

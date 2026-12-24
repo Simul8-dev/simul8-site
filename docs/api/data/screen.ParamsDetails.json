@@ -1,0 +1,1 @@
+{"parameters":[{"name":"subject","in":"path","description":"The subject name to screen","required":true,"schema":{"type":"string"}}]}

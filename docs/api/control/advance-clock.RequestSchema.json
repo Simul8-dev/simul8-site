@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"`POST /v1/clock/advance` body.","required":["seconds"],"properties":{"seconds":{"type":"integer","format":"int64","description":"The number of seconds to move simulated time forward."}},"title":"AdvanceClockBody"}}},"required":true}}
