@@ -218,5 +218,13 @@
       "href": "https://serv.sentin8.dev/"
     }
   ],
-  "crossrefs": []
+  "crossrefs": [],
+  "ogCard": {
+    "motif": "simulators",
+    "descriptor": [
+      "Every external party, simulated and opted",
+      "in per environment, deterministically."
+    ],
+    "footer": "Platform simulators  ·  External parties"
+  }
 }
